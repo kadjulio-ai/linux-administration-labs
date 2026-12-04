@@ -34,6 +34,8 @@ To display only running services:
 ```bash
 systemctl list-units --type=service --state=running
 ```
+![Displaying only running services](screenshots/service-status-running.png)
+
 
 ### 1.2 Inspecting service status
 
@@ -41,6 +43,9 @@ systemctl list-units --type=service --state=running
 systemctl status cron
 systemctl status dbus
 ```
+
+![Cron scheduler status](screenshots/service-status-cron.png)
+
 
 The commands were used to investigate service states and identify their characteristics.
 
@@ -56,6 +61,8 @@ Important status fields:
 ```bash
 systemctl show cron -p ActiveState -p SubState -p UnitFileState
 ```
+
+![Cron service properties](screenshots/service-status-cron-p.png)
 
 Observed output:
 
@@ -98,6 +105,14 @@ Verify its final state:
 ```bash
 systemctl status lab03-test
 ```
+
+Check its logs:
+
+```bash
+journaltl -u lab03-test --no-pager
+```
+
+![Service log](screenshots/serv-manag-journalctl-lab.png)
 
 **Key concepts:** `start`, `stop`, `restart`, `enable`, and `disable` perform different service management operations. Stopping a service does not necessarily disable its automatic startup.
 
