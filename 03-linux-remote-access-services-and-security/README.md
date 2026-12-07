@@ -432,6 +432,7 @@ The destination responded at the first visible hop:
 ```text
 1 dns.google (8.8.8.8) 39.490 ms 39.877 ms 39.035 ms
 ```
+![ICMP-based traceroute](screenshots/traceroute.png)
 
 The results demonstrate that traceroute output can vary depending on the probe method and network behavior. Intermediate routers may filter or fail to respond to diagnostic packets.
 
@@ -463,6 +464,7 @@ This indicates that SSH was listening on all IPv4 and IPv6 interfaces.
 ```bash
 sudo ss -tunap
 ```
+![Active connections and processes](screenshots/ss-tunap.png)
 
 The command displays TCP and UDP sockets, including their states and associated processes.
 
