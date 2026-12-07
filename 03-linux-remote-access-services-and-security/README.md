@@ -148,6 +148,7 @@ Some important fields include:
 ```bash
 top
 ```
+![Monitoring system activity](screenshots/proc-manag-top.png)
 
 The `top` utility provides real-time information about processes and system resource usage.
 
@@ -172,6 +173,7 @@ The command displays the process owner, PID, parent process ID (PPID), state, an
 ```bash
 pstree -p 912
 ```
+![Process tree and PIDs for process 912](screenshots/proc-manag-pstree.png)
 
 This command displays the process hierarchy, including parent and child processes.
 
@@ -188,6 +190,7 @@ After identifying its PID, it was terminated using:
 ```bash
 kill <PID>
 ```
+![Monitoring and terminating processes by PID](screenshots/proc-manag-pgrep-ps-kill.png)
 
 The default `kill` signal is SIGTERM, which requests a process to terminate gracefully.
 
@@ -216,6 +219,7 @@ Check the service status:
 ```bash
 sudo systemctl status ssh
 ```
+![SSH status](screenshots/ssh-active.png)
 
 Start the service:
 
@@ -259,7 +263,7 @@ From Windows PowerShell:
 ```powershell
 ssh -p 2222 kate@localhost
 ```
-
+![SSH connection on custom port 2222 in Windows PowerShell](screenshots/ssh-powershell.png)
 The connection was successfully established.
 
 **Key concepts:** SSH server, remote administration, TCP port forwarding, NAT networking, and authentication.
@@ -316,6 +320,7 @@ The SSH rule was confirmed for both IPv4 and IPv6:
 22/tcp       ALLOW IN    Anywhere
 22/tcp (v6)  ALLOW IN    Anywhere (v6)
 ```
+![Checking firewall status](screenshots/ufw-status-verbose.png)
 
 The numbered rules can be displayed with:
 
@@ -360,6 +365,7 @@ The `-c 4` parameter limits the test to four requests.
 ```bash
 ping -c 4 google.com
 ```
+![Testing IP conectivity and DNS resolution](screenshots/ping-icmp-dns.png)
 
 The test was also successful, with no packet loss.
 
@@ -472,6 +478,7 @@ Relevant observations included:
 ```bash
 sudo ss -tnp
 ```
+![Inspecting TCP and UDP connections](screenshots/tcp-udp-connections-ss-tun.png)
 
 An established connection was observed:
 
@@ -482,6 +489,8 @@ ESTAB 10.0.2.15:22 10.0.2.2:63151
 The connection represented an active SSH session.
 
 A second SSH session was opened from another Windows PowerShell window. The command then displayed two established TCP connections.
+
+![Second SSH session](screenshots/tcp-connections-second-ssh.png)
 
 This demonstrated that a single SSH service can handle multiple simultaneous connections using the same destination port.
 
@@ -498,6 +507,7 @@ System logs provide information about service activity, authentication events, a
 ```bash
 sudo journalctl -u ssh --since today --no-pager
 ```
+![SSH logs inspection](screenshots/ssh-logs.png)
 
 The logs showed:
 
