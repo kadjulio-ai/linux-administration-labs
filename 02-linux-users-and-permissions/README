@@ -281,3 +281,5 @@ This lab demonstrated how Linux users, groups, ownership, and permissions can be
 The configuration allowed members of the same department to collaborate within shared directories while preventing users from accessing resources belonging to the other department.
 
 The lab also demonstrated how SGID and `umask` influence group ownership and file permissions in shared environments.
+
+
