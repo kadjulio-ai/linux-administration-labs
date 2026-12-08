@@ -480,7 +480,7 @@ Relevant observations included:
 ```bash
 sudo ss -tnp
 ```
-![Inspecting TCP and UDP connections](screenshots/tcp-udp-connections-ss-tun.png)
+![Inspecting TCP and UDP connections](screenshots/tcp-udp-connection-ss-tun.png)
 
 An established connection was observed:
 
